@@ -3,4 +3,4 @@
   publish = "dist/"
 
 [build.environment]
-  NODE_VERSION = "v14"
+  NODE_VERSION = "20"
