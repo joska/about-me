@@ -70,6 +70,10 @@ body {
    flex-direction: column;
    text-align: center;
    align-items: flex-end;
+   // <picture> only switches the source, let the img be the flex item
+   picture {
+      display: contents;
+   }
    img {
       max-height: 15vh;
       min-height: 100px;
