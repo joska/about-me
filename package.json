@@ -18,7 +18,7 @@
     "not dead"
   ],
   "dependencies": {
-    "bootstrap": "^5.3.2"
+    "bootstrap": "^5.3.9"
   },
   "devDependencies": {
     "@parcel/packager-raw-url": "2.16.4",
