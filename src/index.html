@@ -31,9 +31,13 @@
 <div class="container-fluid">
     <div class="row">
         <div class="col-12 col-lg-6 d-flex align-content-bottom photo">
-            <img
-                    src='img/mobile_bg.jpg'
-                    alt="Photo of me in a black & yellow check shirt"/>
+            <picture>
+                <!-- The photo is hidden on large screens, so don't download it there -->
+                <source media="(min-width: 992px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+                <img
+                        src='img/mobile_bg.webp'
+                        alt="Photo of me in a black & yellow check shirt"/>
+            </picture>
         </div>
         <div
                 class="col-12 col-lg-6 d-flex align-content-center about-me"
@@ -74,7 +78,7 @@
                         <li>
                             <a href="mailto:josef@sekava.cz">josef@sekava.cz</a>
                         </li>
-                        <li><a href="tel:00420732215945">+420 732 215 945</a></li>
+                        <li><a href="tel:+420732215945">+420 732 215 945</a></li>
                         <li><span>IČ: 86997386</span></li>
                     </ul>
                 </section>
@@ -130,7 +134,7 @@
                         >
                             <img src='img/email.svg' alt="E-mail"/>
                         </a>
-                        <a href="tel:00420732215945" class="badge" title="Call me">
+                        <a href="tel:+420732215945" class="badge" title="Call me">
                             <img src='img/phone.svg' alt="Phone"/>
                         </a>
                     </div>

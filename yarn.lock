@@ -2,6 +2,11 @@
 # yarn lockfile v1
 
 
+"@fontsource/raleway@^6.0.2":
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/@fontsource/raleway/-/raleway-6.0.2.tgz#edb6f97f452c46a975fe1f051a50e5f75d1bb9d4"
+  integrity sha512-19WsrGwn9gRmlY+97MmyOyT/g1vWILPILhjCOtxj6UzNT+ymDInWTf42SxZezxsfrQgEGqiUUa6CHR7b8MxVpg==
+
 "@lezer/common@^1.0.0":
   version "1.1.0"
   resolved "https://registry.yarnpkg.com/@lezer/common/-/common-1.1.0.tgz#2e5bfe01d7a2ada6056d93c677bba4f1495e098a"
