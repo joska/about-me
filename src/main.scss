@@ -203,16 +203,11 @@ body {
 
    @include media-breakpoint-up(md) {
       padding: 3em 0;
-      justify-content: left;
-   }
-
-   @include media-breakpoint-up(md) {
+      // Spread the icons over one line; the gaps shrink with a narrow column
+      justify-content: space-between;
+      max-width: 25rem;
       .badge {
-         padding: 0.25em 0.6em;
-         // Align first item with the text left border
-         &:first-child {
-            padding-left: 0;
-         }
+         padding: 0.25em 0;
       }
    }
    @include media-breakpoint-up(lg) {
